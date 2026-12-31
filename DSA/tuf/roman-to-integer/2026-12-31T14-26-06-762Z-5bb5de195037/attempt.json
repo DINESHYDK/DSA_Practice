@@ -1,0 +1,14 @@
+{
+  "platform": "TUF",
+  "url": "https://takeuforward.org/practice/dsa/roman-to-integer",
+  "title": "Roman To Integer",
+  "language": "cpp",
+  "verdict": "Accepted",
+  "assistance": "Assistance unknown",
+  "confidence": "Confidence unknown",
+  "topic": "",
+  "notes": "",
+  "revision": false,
+  "created": "2026-12-31T14:26:06.762Z",
+  "hash": "5bb5de1950376bc145725fed089ca5d6b3d6f3dd0c06323236e04c20837995a8"
+}
