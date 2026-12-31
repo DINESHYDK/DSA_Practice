@@ -1,0 +1,14 @@
+{
+  "platform": "TUF",
+  "url": "https://takeuforward.org/practice/dsa/search-insert-position",
+  "title": "Search Insert Position",
+  "language": "cpp",
+  "verdict": "Accepted",
+  "assistance": "Assistance unknown",
+  "confidence": "Confidence unknown",
+  "topic": "",
+  "notes": "",
+  "revision": true,
+  "created": "2026-12-31T03:51:43.795Z",
+  "hash": "d7c2811affbd2cf86d0ef49024ddd797fb4b4e0ad15de3e70bdfee69de0439e1"
+}
