@@ -1,0 +1,14 @@
+{
+  "platform": "TUF",
+  "url": "https://takeuforward.org/practice/dsa/string-to-integer-atoi",
+  "title": "String To Integer Atoi",
+  "language": "cpp",
+  "verdict": "Wrong answer",
+  "assistance": "Assistance unknown",
+  "confidence": "Confidence unknown",
+  "topic": "",
+  "notes": "",
+  "revision": false,
+  "created": "2026-12-31T14:42:33.601Z",
+  "hash": "fe80679be7a794f5125f698241357bfc9fbe958b972572a8a375ecabe6247c33"
+}
