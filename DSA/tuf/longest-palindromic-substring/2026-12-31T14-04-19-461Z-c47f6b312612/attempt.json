@@ -1,0 +1,14 @@
+{
+  "platform": "TUF",
+  "url": "https://takeuforward.org/practice/dsa/longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "language": "cpp",
+  "verdict": "Accepted",
+  "assistance": "Assistance unknown",
+  "confidence": "Confidence unknown",
+  "topic": "",
+  "notes": "",
+  "revision": false,
+  "created": "2026-12-31T14:04:19.461Z",
+  "hash": "c47f6b3126128956dd698444c66e7ebb4a024111c27728ad1485b3325dba3394"
+}
