@@ -1,0 +1,14 @@
+{
+  "platform": "TUF",
+  "url": "https://takeuforward.org/practice/dsa/maximum-product-subarray-in-an-array",
+  "title": "Maximum Product Subarray In An Array",
+  "language": "cpp",
+  "verdict": "Wrong answer",
+  "assistance": "Assistance unknown",
+  "confidence": "Confidence unknown",
+  "topic": "",
+  "notes": "",
+  "revision": false,
+  "created": "2027-01-01T17:47:18.696Z",
+  "hash": "158276d9368cea9e8fa748836ae15c189247805f20f5591ca5fa7add7a59fa81"
+}
