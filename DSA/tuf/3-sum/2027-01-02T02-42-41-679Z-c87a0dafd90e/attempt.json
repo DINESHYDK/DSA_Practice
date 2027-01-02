@@ -1,0 +1,14 @@
+{
+  "platform": "TUF",
+  "url": "https://takeuforward.org/practice/dsa/3-sum",
+  "title": "3 Sum",
+  "language": "cpp",
+  "verdict": "Accepted",
+  "assistance": "Assistance unknown",
+  "confidence": "Confidence unknown",
+  "topic": "",
+  "notes": "",
+  "revision": false,
+  "created": "2027-01-02T02:42:41.679Z",
+  "hash": "c87a0dafd90e72b28d98b0d44f7c992ccf0cad0d775597c35e1802faff0db347"
+}
